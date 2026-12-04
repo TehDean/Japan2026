@@ -3,7 +3,7 @@
 // Map pieces, fonts and the map library: use the saved copy, fetch and save it the first time.
 // Suggestions (Supabase), photo lookups (Wikipedia) and the forecast (Open-Meteo) always go to the network; the photos
 // themselves are saved. The kitsune's weather.json: network first, saved copy offline.
-const VERSION = "jp26-v4";   // bump to make installed copies drop their saved page
+const VERSION = "jp26-v5";   // bump to make installed copies drop their saved page
 const SHELL = "shell-" + VERSION;
 const ASSETS = "assets-" + VERSION;
 const TILES = "tiles-" + VERSION;

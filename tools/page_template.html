@@ -752,6 +752,16 @@ const INFO_TABS = [
 ];
 
 function renderAll(fly = true) { buildTabs(); show(current, fly); }
+// Open on today's day during the trip (Japan time); before the trip, the first day; after it, the last day.
+function todayIndex() {
+  const t = new Date(Date.now() + 9 * 3600e3), m = t.getUTCMonth() + 1, d = t.getUTCDate(), y = t.getUTCFullYear();
+  const key = n => { const x = /(\d{1,2})\/(\d{1,2})/.exec(DAYS[n].date || ""); return x ? (+x[1] < 6 ? 2027 : 2026) * 10000 + (+x[1]) * 100 + (+x[2]) : 0; };
+  const today = y * 10000 + m * 100 + d;
+  let best = 0;
+  for (let n = 0; n < DAYS.length; n++) if (key(n) && key(n) <= today) best = n;
+  return best;
+}
+current = todayIndex();
 renderAll();
 
 /*SUGGEST_JS*/
