@@ -1,139 +1,96 @@
 {
- "checked": "2026-12-05T07:41+09:00",
- "checked_label": "Dec 5, 7:41 AM Japan time",
+ "checked": "2026-12-06T07:41+09:00",
+ "checked_label": "Dec 6, 7:41 AM Japan time",
  "forecast": {
-  "2026-12-05": {
-   "Tokyo": {
-    "code": 3,
-    "hi": 62,
-    "lo": 44,
-    "rain": 0.0,
-    "pop": 0,
-    "wind": 7,
-    "snow": 0.0
-   },
-   "Osaka": {
-    "code": 63,
-    "hi": 62,
-    "lo": 42,
-    "rain": 0.05,
-    "pop": 19,
-    "wind": 6,
-    "snow": 0.0
-   },
-   "Kyoto": {
-    "code": 65,
-    "hi": 62,
-    "lo": 41,
-    "rain": 0.11,
-    "pop": 19,
-    "wind": 8,
-    "snow": 0.0
-   },
-   "Hakone": {
-    "code": 61,
-    "hi": 61,
-    "lo": 43,
-    "rain": 0.02,
-    "pop": 12,
-    "wind": 7,
-    "snow": 0.0
-   }
-  },
   "2026-12-06": {
    "Tokyo": {
     "code": 65,
-    "hi": 62,
+    "hi": 61,
     "lo": 49,
-    "rain": 0.23,
+    "rain": 0.11,
     "pop": 19,
-    "wind": 12,
+    "wind": 23,
     "snow": 0.0
    },
    "Osaka": {
     "code": 65,
     "hi": 69,
-    "lo": 55,
-    "rain": 1.06,
-    "pop": 56,
-    "wind": 22,
+    "lo": 61,
+    "rain": 0.35,
+    "pop": 75,
+    "wind": 28,
     "snow": 0.0
    },
    "Kyoto": {
-    "code": 65,
-    "hi": 70,
-    "lo": 54,
-    "rain": 0.8,
-    "pop": 50,
-    "wind": 13,
+    "code": 63,
+    "hi": 69,
+    "lo": 59,
+    "rain": 0.22,
+    "pop": 69,
+    "wind": 15,
     "snow": 0.0
    },
    "Hakone": {
-    "code": 80,
-    "hi": 67,
-    "lo": 51,
-    "rain": 0.35,
-    "pop": 44,
-    "wind": 25,
+    "code": 65,
+    "hi": 66,
+    "lo": 54,
+    "rain": 0.44,
+    "pop": 50,
+    "wind": 26,
     "snow": 0.0
    }
   },
   "2026-12-07": {
    "Tokyo": {
     "code": 65,
-    "hi": 57,
-    "lo": 51,
-    "rain": 1.12,
-    "pop": 31,
-    "wind": 16,
+    "hi": 56,
+    "lo": 53,
+    "rain": 0.33,
+    "pop": 94,
+    "wind": 12,
     "snow": 0.0
    },
    "Osaka": {
     "code": 65,
-    "hi": 65,
-    "lo": 60,
-    "rain": 1.0,
-    "pop": 38,
-    "wind": 8,
+    "hi": 68,
+    "lo": 58,
+    "rain": 0.92,
+    "pop": 31,
+    "wind": 9,
     "snow": 0.0
    },
    "Kyoto": {
     "code": 65,
-    "hi": 65,
-    "lo": 58,
-    "rain": 0.65,
-    "pop": 38,
-    "wind": 8,
+    "hi": 64,
+    "lo": 57,
+    "rain": 0.73,
+    "pop": 31,
+    "wind": 11,
     "snow": 0.0
    },
    "Hakone": {
     "code": 65,
-    "hi": 59,
-    "lo": 54,
-    "rain": 1.41,
-    "pop": 50,
-    "wind": 19,
+    "hi": 57,
+    "lo": 55,
+    "rain": 0.41,
+    "pop": 44,
+    "wind": 17,
     "snow": 0.0
    }
   }
  },
  "notes": {
-  "2026-12-05": {
-   "level": "ok",
-   "note": "🦊 A mild, mostly dry day in Osaka, low 60s and calm. Great for Osaka Castle and the Umeda Sky sunset. A few showers may arrive around 6 to 9 PM while you hop to HEP FIVE and Ura Namba, and it cools to the low 40s, so pack a small umbrella and a jacket.",
-   "alternatives": []
-  },
   "2026-12-06": {
    "level": "bad",
-   "note": "🦊 A wet, windy travel day: rain in Osaka from about 8 AM (you'll be on the train), showers in Hakone until about 1 PM with gusts near 25 mph, then Shinjuku stays dry until about 9 PM. Mid 60s. Keep umbrellas and rain jackets handy for the late alleys.",
+   "note": "🦊 Wet and windy travel day: rain in Osaka from about 8 AM while you ride the train, and in Hakone until about 2 PM with gusts near 25 mph. Shinjuku is cooler (low 60s, high 40s tonight) and mostly dry until about 10 PM, so do the alleys early and keep umbrellas handy.",
    "alternatives": [
     "Keep Hakone Yuryo: its private baths are roofed, so a rainy soak still works. Skip strolling Hakone-Yumoto's shopping street and take the Romancecar to Shinjuku a little early.",
-    "If it's wet after 9 PM, trade the Omoide Yokocho stroll for a seat inside a Golden Gai bar or the covered Shinjuku Subnade underground mall, a few minutes from Hotel Gracery."
+    "If rain arrives before you're done, trade the Omoide Yokocho stroll for a seat inside a Golden Gai bar or the covered Shinjuku Subnade underground mall, a few minutes from Hotel Gracery."
    ]
   },
   "2026-12-07": {
    "level": "bad",
-   "note": "🦊 Rainy last morning in Tokyo: rain about 8 to 10 AM, possibly heavy, low to mid 50s, then a drier window before more rain tonight. Keep the Shinjuku stroll under cover and give yourselves extra time getting to Haneda.",
+   "note": "🦊 A rainy last day in Tokyo: rain likely from about 9 AM on, mid 50s, breezy. Keep the Shinjuku stroll under cover and give yourselves extra time getting to Haneda.",
    "alternatives": [
     "Swap the outdoor stroll for Isetan Shinjuku's food hall and shops: indoors, about 10 minutes' walk from Hotel Gracery.",
     "Or browse Takashimaya Times Square and Kinokuniya by Shinjuku Station's south exit, all under one roof and close to the train to Haneda."
